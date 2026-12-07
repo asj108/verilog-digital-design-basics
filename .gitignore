@@ -1,0 +1,27 @@
+# ---- Simulation output ----
+build/
+*.vvp
+*.vcd
+*.fst
+a.out
+
+# ---- Xilinx Vivado project output ----
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.xpr
+*.jou
+*.log
+*.str
+webtalk*
+xsim.dir/
+
+# ---- OS / editor clutter ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
